@@ -1,0 +1,100 @@
+[
+  {
+    "id": 2,
+    "name": "باکس گل قرمز و سفید",
+    "code": "23332",
+    "slug": "item-8e7a70",
+    "description": "باکس گل قرمز و سفید مخصوص ولنتاین",
+    "price": 2300000,
+    "previous_price": null,
+    "category_id": 2,
+    "category_name": "باکس گل",
+    "main_image": "assets/products/91539476f5eb07943da92eb0284c7a1c.jpg",
+    "images": [
+      "assets/products/91539476f5eb07943da92eb0284c7a1c.jpg",
+      "assets/products/44ebaafd37c789dd1a157315c6cb5d42.jpg"
+    ],
+    "availability": "available",
+    "is_featured": true,
+    "views": 8,
+    "display_order": 1
+  },
+  {
+    "id": 3,
+    "name": "دسته گل آبی",
+    "code": "2344",
+    "slug": "item-7e7bf5",
+    "description": "",
+    "price": 1000000,
+    "previous_price": 1199996,
+    "category_id": 3,
+    "category_name": "دسته گل",
+    "main_image": "assets/products/ef5033ce0dffd25feac2048d282496b3.jpg",
+    "images": [
+      "assets/products/ef5033ce0dffd25feac2048d282496b3.jpg"
+    ],
+    "availability": "available",
+    "is_featured": false,
+    "views": 3,
+    "display_order": 2
+  },
+  {
+    "id": 4,
+    "name": "دسته گل آبی،روشن",
+    "code": "2354",
+    "slug": "item-724b8c",
+    "description": "",
+    "price": 3000000,
+    "previous_price": null,
+    "category_id": 3,
+    "category_name": "دسته گل",
+    "main_image": "assets/products/3136a94165d6daea568a60c95f53bb7f.jpg",
+    "images": [
+      "assets/products/3136a94165d6daea568a60c95f53bb7f.jpg",
+      "assets/products/bba7326ceeef421aedde8b03b38a2235.jpg",
+      "assets/products/631bdb3dab79178327580da49c96b367.jpg"
+    ],
+    "availability": "available",
+    "is_featured": true,
+    "views": 11,
+    "display_order": 0
+  },
+  {
+    "id": 5,
+    "name": "دسته گل قرمز",
+    "code": "4555",
+    "slug": "item-d4c6f3",
+    "description": "",
+    "price": 1500000,
+    "previous_price": null,
+    "category_id": 3,
+    "category_name": "دسته گل",
+    "main_image": "assets/products/a61656abe1a83468dba826afc445dad2.jpg",
+    "images": [
+      "assets/products/a61656abe1a83468dba826afc445dad2.jpg"
+    ],
+    "availability": "available",
+    "is_featured": false,
+    "views": 6,
+    "display_order": 0
+  },
+  {
+    "id": 6,
+    "name": "دسته گل خاص قرمز",
+    "code": "1234",
+    "slug": "item-7147ea",
+    "description": "",
+    "price": 999999,
+    "previous_price": null,
+    "category_id": 4,
+    "category_name": "لاکچری",
+    "main_image": "assets/products/e8ea830d8a430f24df034e094b67371d.jpg",
+    "images": [
+      "assets/products/e8ea830d8a430f24df034e094b67371d.jpg"
+    ],
+    "availability": "available",
+    "is_featured": true,
+    "views": 1,
+    "display_order": 0
+  }
+]

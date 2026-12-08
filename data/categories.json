@@ -1,0 +1,23 @@
+[
+  {
+    "id": 2,
+    "name": "باکس گل",
+    "slug": "flower-box",
+    "sort_order": 1,
+    "image": "assets/products/91539476f5eb07943da92eb0284c7a1c.jpg"
+  },
+  {
+    "id": 3,
+    "name": "دسته گل",
+    "slug": "flower-bouquet",
+    "sort_order": 1,
+    "image": "assets/products/ef5033ce0dffd25feac2048d282496b3.jpg"
+  },
+  {
+    "id": 4,
+    "name": "لاکچری",
+    "slug": "lac",
+    "sort_order": 2,
+    "image": "assets/products/e8ea830d8a430f24df034e094b67371d.jpg"
+  }
+]

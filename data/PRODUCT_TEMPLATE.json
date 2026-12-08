@@ -1,0 +1,19 @@
+{
+  "id": 7,
+  "name": "نام محصول",
+  "code": "کد",
+  "slug": "unique-product-slug",
+  "description": "توضیح محصول",
+  "price": 1000000,
+  "previous_price": null,
+  "category_id": 2,
+  "category_name": "باکس گل",
+  "main_image": "assets/products/example.webp",
+  "images": [
+    "assets/products/example.webp"
+  ],
+  "availability": "available",
+  "is_featured": false,
+  "views": 0,
+  "display_order": 10
+}

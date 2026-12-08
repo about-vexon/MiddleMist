@@ -1,0 +1,18 @@
+{
+  "brand": "MiddleMist",
+  "tagline": "زیبایی در ساده‌ترین لحظه‌ها",
+  "social": {
+    "instagram": "https://www.instagram.com/middlemisst_/",
+    "telegram": "https://t.me/velvetduusk",
+    "bale": "https://web.bale.ai/contacts?uid=227574368"
+  },
+  "coupon": {
+    "code": "SADAF",
+    "type": "percent",
+    "value": 20,
+    "active": true
+  },
+  "popular_product_limit": 5,
+  "products_per_page": 12,
+  "site_url": "https://YOUR-GITHUB-USERNAME.github.io/YOUR-REPOSITORY"
+}
